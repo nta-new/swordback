@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "swordback",
+  "version": "${version}",
+  "name": "Vác Kiếm (Sword Back)",
+  "description": "Kiếm để trong ô trang bị mà không cầm sẽ được vác chéo sau lưng. Tay đưa ra sau lấy hoặc cất kiếm, người khác cũng nhìn thấy.",
+  "authors": ["Nta"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nta.swordback.SwordBackMod"],
+    "client": ["com.nta.swordback.SwordBackClient"]
+  },
+  "mixins": [
+    { "config": "swordback.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

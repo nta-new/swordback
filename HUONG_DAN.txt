@@ -1,0 +1,25 @@
+MOD VAC KIEM (Sword Back) - Fabric cho Minecraft 1.21.11   (tac gia: Nta)
+=======================================================================
+Tinh nang
+  - Kiem de trong cac o nhanh (1-9) ma KHONG cam trong tay se duoc vac cheo sau lung.
+  - Khi doi sang kiem: tay cam kiem dua ra sau vai de lay kiem. Khi doi di: tay dua ra sau de cat kiem.
+  - Chi thay o goc nhin thu 3 (F5); nguoi choi khac deu nhin thay.
+  - Dung duoc voi moi vat pham trong the "minecraft:swords" (kiem thuong va kiem cua mod khac).
+  - Mod phai cai tren CA may chu va may khach (de nguoi khac nhin thay kiem sau lung).
+    Choi mot minh / mo LAN: chi can cai mot lan tren may ban.
+
+Build ra file jar (giong cac mod truoc)
+  CACH 1 - GitHub: tao repository moi, tai TOAN BO noi dung thu muc nay len (nho .github),
+           tab Actions -> build -> Run workflow, tai artifact "tienkhi-mod" (ten artifact cu cua workflow), lay file swordback-1.0.0.jar.
+  CACH 2 - May tinh: cai JDK 21 + Gradle 9, chay:  gradle build   -> build/libs/swordback-1.0.0.jar
+
+Cai dat: Fabric Loader 0.18+, Fabric API cho 1.21.11, chep swordback-1.0.0.jar vao thu muc mods.
+
+Chinh vi tri kiem (khong can build lai)
+  Sua file  .minecraft/config/swordback.json  roi khoi dong lai game:
+    offsetX / offsetY / offsetZ : dich vi tri (don vi khoi). offsetY lon = kiem xuong thap, offsetZ lon = kiem ra xa lung.
+    rotX / rotY / rotZ          : xoay (do). Neu kiem bi nguoc/lat: thu rotZ = 180, hoac rotY = 180.
+    scale                       : kich thuoc kiem.
+    animationTicks              : do dai hieu ung tay (tick, 20 tick = 1 giay).
+    armPitch / armYaw / armRoll : goc tay khi ra sau lay kiem (radian).
+    enabled                     : false de tat hieu ung.
